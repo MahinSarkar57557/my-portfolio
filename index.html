@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahin Sarkar | Full-Stack Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Mahin<span>.dev</span></a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button id="menu-btn" class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="about" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="subtitle">Hi, I am</p>
+                <h1 class="main-title">Mahin Sarkar</h1>
+                <h2 class="role-title">Full-Stack & IoT Developer</h2>
+                <p class="hero-desc">
+                    I focus on building complete website applications and modern dashboard solutions. Dedicated to transforming ideas into robust, optimized backend logic and pixel-perfect responsive user interfaces.
+                </p>
+                <div class="btn-group">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image-area">
+                <div class="image-wrapper">
+                    <div class="image-bg"></div>
+                    <img src="mahin1.png" alt="Mahin Sarkar" class="profile-img">
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-box-container">
+            <div class="profile-card">
+                <h3><i class="fa-solid fa-graduation-cap"></i> Professional Profile</h3>
+                <p>
+                    I am a highly driven Computer Science and Engineering (CSE) student at BAIUST, deeply passionate about building the next generation of interconnected digital systems. Over the past 2 years of rigorous, hands-on structural development, I have actively specialized in bridging the gap between hardware execution and advanced software solutions. My technical expertise spans across designing robust full-stack web applications, configuring optimized database architectures, and deploying end-to-end IoT frameworks. 
+                    <br><br>
+                    Throughout my professional journey, I have had the privilege of working on impactful contract positions and enterprise-level engineering projects with prominent industry names like <span class="highlight">Corporate XI</span> and <span class="highlight">IT Bangladesh</span>. Collaborating closely with top-tier technology consultants and senior corporate leads has significantly shaped my technical worldview. It has enabled me to master agile production lifecycles, architect scalable backend microservices using Django and MySQL, and seamlessly stream real-time sensor telemetry from hardware devices to live web dashboards. I thrive on solving complex computational problems, optimizing database queries for high-performance networks, and engineering practical automation solutions that successfully address real-world business challenges.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="section-title">
+            <h2>Technical Expertise</h2>
+            <div class="title-line"></div>
+        </div>
+        
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="icon text-rose"><i class="fa-solid fa-laptop-code"></i></div>
+                <h3>Frontend Development</h3>
+                <ul>
+                    <li><i class="fa-brands fa-html5 text-orange"></i> HTML5</li>
+                    <li><i class="fa-brands fa-css3-alt text-blue"></i> CSS3</li>
+                    <li><i class="fa-brands fa-js text-yellow"></i> JavaScript</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon text-emerald"><i class="fa-solid fa-database"></i></div>
+                <h3>Backend & Database</h3>
+                <ul>
+                    <li><i class="fa-brands fa-python text-yellow-alt"></i> Python</li>
+                    <li><i class="fa-solid fa-cubes text-emerald"></i> Django Framework</li>
+                    <li><i class="fa-solid fa-server text-sky"></i> MySQL</li>
+                    <li><i class="fa-solid fa-sliders text-teal"></i> phpMyAdmin</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon text-purple"><i class="fa-solid fa-toolbox"></i></div>
+                <h3>Tools & Environment</h3>
+                <ul>
+                    <li><i class="fa-solid fa-code text-blue-alt"></i> VS Code</li>
+                    <li><i class="fa-brands fa-github text-white"></i> GitHub / Git</li>
+                    <li><i class="fa-brands fa-apple text-gray"></i> macOS</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="section-title">
+            <h2>Featured Projects</h2>
+            <div class="title-line"></div>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="construction.png" alt="Smart Construction Dashboard">
+                </div>
+                <div class="project-info">
+                    <div class="tags">
+                        <span class="tag tag-sky">IoT System</span>
+                        <span class="tag tag-purple">Full-Stack</span>
+                    </div>
+                    <h3>Smart Construction Monitoring & Management System</h3>
+                    <p>
+                        A real-time live command center dashboard that fully automates construction site surveillance. It integrates an RFID-based attendance gate to secure and log labor tracking efficiently. Built with an HX711 load cell node for real-time material weight measurement, alongside ultrasonic sensors to instantly monitor water tank levels and analyze total sand stock volume. All incoming telemetry data is rendered seamlessly on a responsive analytics timeline graph.
+                    </p>
+                    <div class="project-footer">
+                        <a href="#" class="repo-link"><i class="fa-brands fa-github"></i> View Repository</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="sarkar.png" alt="Sarkar Enterprise E-Commerce">
+                </div>
+                <div class="project-info">
+                    <div class="tags">
+                        <span class="tag tag-emerald">Django</span>
+                        <span class="tag tag-amber">MySQL</span>
+                    </div>
+                    <h3>Sarkar Enterprise E-Commerce & Inventory Management</h3>
+                    <p>
+                        A dynamic e-commerce showcase and inventory platform engineered to transition commercial operations into digital pipelines. The frontend interface cleanly structures premium inventory categories including doors, sanitaryware, tiles, and paints. Developed with advanced category-based sorting matrices and dynamic shopping cart actions. Powering the backend is the Django framework communicating with a structured MySQL database via phpMyAdmin to govern product stocks and store data seamlessly.
+                    </p>
+                    <div class="project-footer">
+                        <a href="#" class="repo-link"><i class="fa-brands fa-github"></i> View Repository</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-card">
+            <div class="contact-header">
+                <h2>Get In Touch</h2>
+                <p>Let's build something amazing together</p>
+            </div>
+            
+            <div class="contact-methods">
+                <div class="method-item">
+                    <div class="icon-circle shadow-sky"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="method-text">
+                        <h4>Email Me</h4>
+                        <p><a href="mailto:mahinsarkar196@fmail.com">mahinsarkar196@fmail.com</a></p>
+                    </div>
+                </div>
+                <div class="method-item">
+                    <div class="icon-circle shadow-sky"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="method-text">
+                        <h4>Location</h4>
+                        <p>Chandina, Comilla, Bangladesh</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Mahin Sarkar. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
